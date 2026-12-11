@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CampusBite account dashboard">
+    <title>Dashboard | CampusBite</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/config.js" defer></script>
+    <script src="./js/api.js" defer></script>
+    <script src="./js/app.js" defer></script>
+  </head>
+  <body data-page="dashboard">
+    <header class="site-header dashboard-header">
+      <a class="brand" href="./index.html" aria-label="CampusBite home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        CampusBite
+      </a>
+      <div class="account-tools">
+        <span class="account-name" id="account-name">Loading account…</span>
+        <button class="button button-small button-quiet" type="button" data-logout>
+          Log out
+        </button>
+      </div>
+    </header>
+    <nav class="dashboard-nav" aria-label="Dashboard sections" id="dashboard-nav"></nav>
+    <main class="dashboard-layout">
+      <div class="global-status" id="global-status" role="status" aria-live="polite"></div>
+      <section id="dashboard-root" aria-live="polite" aria-busy="true">
+        <p class="loading-state">Loading your CampusBite dashboard…</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>CampusBite</span>
+      <a href="./index.html">Home</a>
+    </footer>
+  </body>
+</html>

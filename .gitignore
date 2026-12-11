@@ -1,0 +1,71 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials, private keys, and certificates
+credentials/
+secrets/
+credentials.json
+secrets.json
+secret.json
+*credential*.json
+*credentials*.json
+*secret*.json
+*.credential
+*.credentials
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*-credentials.json
+*service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+*.egg-info/
+
+# Test, tool, and build artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+.vercel/
+node_modules/
+*.log
+
+# Local databases and database dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

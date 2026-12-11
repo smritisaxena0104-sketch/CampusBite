@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Create a CampusBite account">
+    <title>Create account | CampusBite</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/config.js" defer></script>
+    <script src="./js/api.js" defer></script>
+    <script src="./js/app.js" defer></script>
+  </head>
+  <body class="auth-page" data-page="register">
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        CampusBite
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./login.html">Log in</a>
+      </nav>
+    </header>
+    <main class="auth-layout">
+      <section class="auth-panel">
+        <p class="eyebrow">JOIN THE TABLE</p>
+        <h1>Create your account</h1>
+        <p class="muted">Get ready to find your new campus favorite.</p>
+        <form data-auth-form="register" novalidate>
+          <label for="full_name">Full name</label>
+          <input id="full_name" name="full_name" type="text" autocomplete="name"
+                 maxlength="160" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email"
+                 maxlength="320" autocapitalize="off" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password"
+                 autocomplete="new-password" minlength="12" maxlength="128"
+                 required>
+          <button class="button button-full" type="submit">Create account</button>
+          <p class="form-feedback" data-form-feedback role="status" aria-live="polite"></p>
+        </form>
+        <p class="role-note">
+          Public sign-up creates a customer account. Restaurant owner, delivery
+          partner, and administrator accounts are provisioned by the platform.
+        </p>
+        <p class="auth-switch">Already registered? <a href="./login.html">Log in</a></p>
+      </section>
+    </main>
+  </body>
+</html>

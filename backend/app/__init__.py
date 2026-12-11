@@ -1,0 +1,1 @@
+"""CampusBite application package."""

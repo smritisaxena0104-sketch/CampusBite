@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "python deploy/build_frontend.py",
+  "outputDirectory": "dist"
+}
