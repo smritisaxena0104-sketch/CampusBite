@@ -159,6 +159,97 @@ the local frontend.
 4. Add the deployed Vercel origin to Render's `CORS_ORIGINS`. Never put the
    database URI, JWT secret, or Gemini key in Vercel frontend variables.
 
+## Key Features
+
+**Customer**
+- Register and log in securely.
+- Browse restaurants and menus.
+- Place food orders and make dummy payments.
+- Track orders and view order history.
+- Submit reviews and request refunds.
+- Access AI-powered order insights when configured.
+
+**Restaurant Owner**
+- Manage restaurant information and menus.
+- View and manage incoming orders.
+- Assign delivery partners.
+- Process refund requests.
+- Receive order reminders.
+
+**Delivery Partner**
+- View assigned orders.
+- Update delivery status.
+
+**Admin**
+- Access basic administrative operations.
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, Vanilla JavaScript |
+| Backend | Python, FastAPI |
+| API | REST APIs |
+| ORM | SQLAlchemy |
+| Database | PostgreSQL (Supabase) |
+| Migrations | Alembic |
+| Authentication | JWT, Argon2 |
+| AI Integration | Google Gemini API |
+| Backend Deployment Preparation | Render |
+| Frontend Deployment Preparation | Vercel |
+
+## User Roles and Permissions
+
+CampusBite supports four roles:
+
+| Role | Permissions |
+|---|---|
+| Customer | Browse restaurants, place orders, make dummy payments, review and request refunds |
+| Restaurant Owner | Manage restaurants, menus, orders, delivery assignments and refunds |
+| Delivery Partner | View assigned orders and update delivery status |
+| Admin | Perform authorized administrative operations |
+
+Role-based access control (RBAC) and resource ownership checks are enforced by the backend.
+
+## Testing and Verification
+
+The project has undergone backend testing and end-to-end workflow verification.
+
+**Backend Test Results**
+- 58 tests passed.
+- 0 failures.
+- 0 skipped tests.
+
+**End-to-End Workflow Results**
+
+| Workflow | Result |
+|---|---|
+| Customer registration and login | PASS |
+| Restaurant browsing and menu retrieval | PASS |
+| Order placement and price calculation | PASS |
+| Dummy payment and order history | PASS |
+| Owner order management | PASS |
+| Delivery assignment and status updates | PASS |
+| Customer review and refund | PASS |
+| Role-based access restrictions | PASS |
+| Owner reminder database queuing | PASS |
+
+**Testing Limitations**
+- Gemini live integration is not yet verified because the API key is not configured.
+- Reminder queuing is verified, but external notification delivery is not tested.
+- Production deployment on Render and Vercel is not yet verified.
+
+All payment operations use a dummy payment system. No real financial transactions are performed.
+
+## Limitations and Future Improvements
+
+- Configure and verify live Gemini Insights integration.
+- Complete notification bell and reminder delivery functionality.
+- Add user profile image upload and management.
+- Improve dashboard filtering and sorting controls.
+- Add frontend-side logging.
+- Complete Render and Vercel deployment verification.
+- Expand interactive browser testing.
 Deployment configuration is prepared but has not been deployed or tested
 against live Supabase, Render, Vercel, or Gemini credentials. Render
 free-tier sleep/cold starts and per-process in-memory rate limits remain
